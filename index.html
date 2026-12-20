@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXORA | My Digital Universe</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-snap-type: y mandatory;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080b18;
+    color: white;
+}
+
+.slide {
+    min-height: 100vh;
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 55px 10%;
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 80% 20%, #202c60 0, transparent 35%),
+      #080b18;
+}
+
+.slide::after {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    border: 1px solid #536bff55;
+    border-radius: 50%;
+    right: -100px;
+    bottom: -100px;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    background: #080b18cc;
+    backdrop-filter: blur(12px);
+    z-index: 10;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    color: #8fa3ff;
+}
+
+.navtext {
+    color: #aab3d5;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.tag {
+    color: #8fa3ff;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 22px;
+}
+
+h1 {
+    font-size: clamp(48px, 10vw, 100px);
+    line-height: 1;
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: clamp(38px, 7vw, 65px);
+    margin-bottom: 20px;
+}
+
+p {
+    color: #b9c1df;
+    line-height: 1.8;
+    max-width: 650px;
+    font-size: 17px;
+}
+
+.accent {
+    color: #8296ff;
+}
+
+.project-number {
+    color: #7185ff;
+    font-size: 14px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.project-box {
+    margin-top: 35px;
+    padding: 30px;
+    border: 1px solid #536bff66;
+    background: #17204488;
+    border-radius: 22px;
+    max-width: 650px;
+    backdrop-filter: blur(10px);
+}
+
+.project-box a {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 13px 23px;
+    border-radius: 30px;
+    background: #7185ff;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.project-box a:hover {
+    background: #526aff;
+}
+
+.small {
+    font-size: 13px;
+    color: #7e8ab8;
+    margin-top: 30px;
+}
+
+.dots {
+    position: fixed;
+    right: 22px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 11;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.dots a {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #68749b;
+}
+
+.dots a:hover {
+    background: #8296ff;
+    transform: scale(1.5);
+}
+
+@media(max-width:600px) {
+    .slide {
+        padding: 90px 8%;
+    }
+    .navtext {
+        font-size: 9px;
+    }
+    .project-box {
+        padding: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">NEXORA.</div>
+    <div class="navtext">MY DIGITAL UNIVERSE</div>
+</nav>
+
+<div class="dots">
+    <a href="#home"></a>
+    <a href="#skycast"></a>
+    <a href="#calcpro"></a>
+    <a href="#future"></a>
+</div>
+
+<section class="slide" id="home">
+    <div class="tag">WELCOME TO MY WORLD</div>
+    <h1>NEX<span class="accent">ORA.</span></h1>
+    <p>
+        A universe of ideas, technology and creativity.
+        Explore the projects I've built and discover
+        what I'm creating next.
+    </p>
+    <div class="small">SCROLL DOWN TO EXPLORE ↓</div>
+</section>
+
+<section class="slide" id="skycast">
+    <div class="project-number">PROJECT 01 / WEATHER</div>
+    <h2>Sky<span class="accent">Cast.</span></h2>
+    <p>
+        Your weather, beautifully presented.
+        SkyCast is a weather website designed to
+        explore weather conditions and forecasts
+        for cities around the world.
+    </p>
+    <div class="project-box">
+        <div class="tag">LIVE PROJECT</div>
+        <h3>Explore SkyCast</h3>
+        <p>Discover weather forecasts and more.</p>
+        <a href="https://somrikpal.github.io/skycast/" target="_blank">
+            OPEN PROJECT ↗
+        </a>
+    </div>
+</section>
+
+<section class="slide" id="calcpro">
+    <div class="project-number">PROJECT 02 / PRODUCTIVITY</div>
+    <h2>Calc<span class="accent">Pro.</span></h2>
+    <p>
+        A clean and simple calculator experience.
+        CalcPro brings everyday calculations and
+        calculation history together in one place.
+    </p>
+    <div class="project-box">
+        <div class="tag">MY CALCULATOR APP</div>
+        <h3>Explore CalcPro</h3>
+        <p>Simple. Fast. Practical.</p>
+        <a href="https://somrikpal.github.io/calcpro/" target="_blank">
+            OPEN PROJECT ↗
+        </a>
+    </div>
+</section>
+
+<section class="slide" id="future">
+    <div class="project-number">COMING NEXT / FUTURE IDEAS</div>
+    <h2>What's <span class="accent">Next?</span></h2>
+    <p>
+        The journey doesn't end here.
+        More ideas, experiments and digital creations
+        are waiting to become reality.
+    </p>
+    <div class="project-box">
+        <div class="tag">UNDER DEVELOPMENT</div>
+        <h3>Future Projects</h3>
+        <p>New concepts. New possibilities. New experiences.</p>
+    </div>
+    <div class="small">NEXORA © 2026 — BUILT WITH CREATIVITY</div>
+</section>
+
+</body>
+</html>
