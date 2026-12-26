@@ -175,10 +175,56 @@ p {
         padding: 22px;
     }
 }
+    .top-menu {
+    position: fixed;
+    top: 20px;
+    right: 25px;
+    z-index: 9999;
+    display: flex;
+    gap: 22px;
+    align-items: center;
+    padding: 14px 22px;
+    background: rgba(15, 15, 25, 0.85);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 40px;
+}
+
+.top-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.top-menu a:hover {
+    color: #8b7cff;
+}
+
+@media(max-width:600px) {
+    .top-menu {
+        top: 12px;
+        right: 10px;
+        left: 10px;
+        justify-content: center;
+        gap: 16px;
+        padding: 12px 8px;
+    }
+    .top-menu a {
+        font-size: 11px;
+    }
+    }
 </style>
 </head>
 
 <body>
+    <nav class="top-menu">
+    <a href="#home">HOME</a>
+    <a href="mailto:nexora.somrikpaul@gmail.com">PRIMARY EMAIL</a>
+<a href="mailto:suchetapalforspotify@gmail.com">ALTERNATE EMAIL</a>
+    <a href="#about-author">ABOUT AUTHOR</a>
+    </nav>
 
 <nav>
     <div class="logo">NEXORA.</div>
@@ -257,6 +303,16 @@ p {
         </a>
     </div>
 </section>
+    <section class="slide" id="about-author">
+    <div class="project-number">ABOUT THE CREATOR</div>
+    <h2>About the <span class="accent">Author.</span></h2>
+    <p>
+        Hello! I'm Somrik, the creator of Nexora.
+        I enjoy exploring technology, developing
+        websites and creating innovative digital projects.
+    </p>
+    <p>Welcome to my digital world.</p>
+    </section>
 <section class="slide" id="future">
     <div class="project-number">COMING NEXT / FUTURE IDEAS</div>
     <h2>What's <span class="accent">Next?</span></h2>
